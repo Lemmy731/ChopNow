@@ -1,0 +1,6 @@
+## Visual Studio
+.vs/
+# Ignore main config with secrets
+appsettings.json
+appsettings.Development.json
+

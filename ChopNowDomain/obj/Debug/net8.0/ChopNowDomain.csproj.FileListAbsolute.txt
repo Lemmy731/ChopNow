@@ -1,0 +1,12 @@
+C:\Users\hp\source\repos\ChopNowPresentation\ChopNowDomain\bin\Debug\net8.0\ChopNowDomain.deps.json
+C:\Users\hp\source\repos\ChopNowPresentation\ChopNowDomain\bin\Debug\net8.0\ChopNowDomain.dll
+C:\Users\hp\source\repos\ChopNowPresentation\ChopNowDomain\bin\Debug\net8.0\ChopNowDomain.pdb
+C:\Users\hp\source\repos\ChopNowPresentation\ChopNowDomain\obj\Debug\net8.0\ChopNowDomain.csproj.AssemblyReference.cache
+C:\Users\hp\source\repos\ChopNowPresentation\ChopNowDomain\obj\Debug\net8.0\ChopNowDomain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\source\repos\ChopNowPresentation\ChopNowDomain\obj\Debug\net8.0\ChopNowDomain.AssemblyInfoInputs.cache
+C:\Users\hp\source\repos\ChopNowPresentation\ChopNowDomain\obj\Debug\net8.0\ChopNowDomain.AssemblyInfo.cs
+C:\Users\hp\source\repos\ChopNowPresentation\ChopNowDomain\obj\Debug\net8.0\ChopNowDomain.csproj.CoreCompileInputs.cache
+C:\Users\hp\source\repos\ChopNowPresentation\ChopNowDomain\obj\Debug\net8.0\ChopNowDomain.dll
+C:\Users\hp\source\repos\ChopNowPresentation\ChopNowDomain\obj\Debug\net8.0\refint\ChopNowDomain.dll
+C:\Users\hp\source\repos\ChopNowPresentation\ChopNowDomain\obj\Debug\net8.0\ChopNowDomain.pdb
+C:\Users\hp\source\repos\ChopNowPresentation\ChopNowDomain\obj\Debug\net8.0\ref\ChopNowDomain.dll
